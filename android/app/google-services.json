@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "97917645360",
+    "project_id": "voxly-9a0dd",
+    "storage_bucket": "voxly-9a0dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97917645360:android:852ee3efc6d82d927b73f5",
+        "android_client_info": {
+          "package_name": "br.com.voxly.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBryrS2aDXWUw7xWlB5hin0ELRwmsx4fY8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97917645360:android:68cf8b47bd775dc67b73f5",
+        "android_client_info": {
+          "package_name": "com.example.english_app_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBryrS2aDXWUw7xWlB5hin0ELRwmsx4fY8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
