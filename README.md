@@ -4,6 +4,13 @@ Aplicativo desenvolvido em **Flutter** com integração ao **Firebase**, criado 
 
 O projeto foi desenvolvido com foco na prática de desenvolvimento multiplataforma, organização de interfaces e integração com serviços externos.
 
+## 🎬 Demonstração
+
+Veja abaixo uma apresentação do **Voxly Academy** e algumas das principais telas e funcionalidades da aplicação.
+
+[▶️ Assistir ao vídeo de demonstração](docs/demo.mp4)
+
+![Demonstração do Voxly Academy](docs/voxly-demo-cover.png)
 ## Tecnologias
 
 * **Flutter**
